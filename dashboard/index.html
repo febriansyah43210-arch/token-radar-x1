@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Radar X1</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="dot"></span><div><h1>Token Radar <b>X1</b></h1><p>pre-token protocols, valued from their own record - not a prediction of if or when</p></div></div>
+  <div class="meta" id="meta"></div>
+</header>
+<section class="kstrip" id="kstrip"></section>
+<p class="model-line" id="model-line"></p>
+<section class="ledger-wrap"><p class="ledger-title" id="ledger-title"></p><div class="ledger" id="ledger"></div><div class="ledger-legend" id="ledger-legend"></div>
+<div class="chips" id="chips"></div></section>
+<section class="evidence" id="evidence"></section>
+<section class="controls">
+  <div class="tabs" id="tier-tabs"></div>
+  <div class="row2">
+    <input id="q" type="search" placeholder="Search name, chain, category" aria-label="search">
+    <select id="cat-sel" aria-label="category"></select>
+    <select id="chain-sel" aria-label="chain"></select>
+    <button id="reset" type="button">Reset</button>
+    <button id="csv" type="button">CSV</button>
+    <label class="slider">deposit <input id="dep" type="number" min="100" step="100" value="10000"> $</label>
+    <label class="slider">drop share <input id="dsh" type="range" min="1" max="15" step="0.5" value="7"> <output id="dshv">7.0%</output></label>
+    <label class="slider">horizon <input id="wk" type="range" min="4" max="24" step="1" value="12"> <output id="wkv">12 wk</output></label>
+  </div>
+  <p class="filter-note" id="filter-note"></p>
+</section>
+<main id="view"></main>
+<footer><p id="foot"></p></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
